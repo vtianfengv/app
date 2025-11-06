@@ -1,0 +1,98 @@
+{
+	"pages": [{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/regedit_forget/regedit_forget",
+			"style": {
+				"navigationBarTitleText": "忘记",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "应用",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/home/info",
+			"style": {
+				"navigationBarTitleText": "消息",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/home/list",
+			"style": {
+				"navigationBarTitleText": "联系人",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/home/my",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/home/wait",
+			"style": {
+				"navigationBarTitleText": "待办"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#333",
+		"backgroundColor": "#F8F8F8",
+		"navigationStyle": "custom"
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"selectedColor": "#00ff00",
+		"backgroundColor": "#333",
+		"color": "#fff",
+		"list": [{
+				"pagePath": "pages/home/wait",
+				"text": "待办",
+				"iconPath": "/static/wa0.png",
+				"selectedIconPath": "/static/wa1.png"
+			},
+			{
+				"pagePath": "pages/home/info",
+				"text": "信息",
+				"iconPath": "/static/info0.png",
+				"selectedIconPath": "/static/info1.png"
+			}, {
+				"pagePath": "pages/home/list",
+				"text": "列表",
+				"iconPath": "/static/list0.png",
+				"selectedIconPath": "/static/list1.png"
+			}, {
+				"pagePath": "pages/home/home",
+				"text": "主页",
+				"iconPath": "/static/hom0.png",
+				"selectedIconPath": "/static/hom1.png"
+			}, {
+				"pagePath": "pages/home/my",
+				"text": "我的",
+				"iconPath": "/static/my0.png",
+				"selectedIconPath": "/static/my1.png"
+			}
+		]
+	}
+}
